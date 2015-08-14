@@ -5,8 +5,6 @@ http://studiomercury.github.io/digital-publishing-tools-for-wordpress/
 
 # Changelog
 
-**1.0.1**
+**2.0, Public Release**
 * Cleaned up the publish-templates folder
-
-**1.0**
-* Very first release
+* Updated endpoints
