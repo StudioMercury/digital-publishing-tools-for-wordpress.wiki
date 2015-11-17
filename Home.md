@@ -7,7 +7,7 @@ http://studiomercury.github.io/digital-publishing-tools-for-wordpress/
 **2.1 Upcoming Release**
 * User Role support
 * Bulk publishing
-* When creating a new article allow the use of dashes
+* When creating a new article allow the use of underlines
 
 # Changelog
 ### 2.0.10
