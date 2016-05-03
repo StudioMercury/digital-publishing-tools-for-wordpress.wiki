@@ -1,15 +1,28 @@
 # Introduction
-Digital Publishing Tools for WordPress is a plugin that allows anyone to create HTML articles for Digital Publishing Solution directly from WordPress. 
+Digital Publishing Tools for WordPress is a plugin that allows anyone to create HTML articles for AEM Mobile directly from WordPress. 
 For more information please visit:
-http://studiomercury.github.io/digital-publishing-tools-for-wordpress/
+http://digitalpublishing.smny.us
 
-# Roadmap
-**2.1 Upcoming Release**
-* User Role support
-* Bulk publishing
-* When creating a new article allow the use of underlines
 
 # Changelog
+### 2.1
+**New Features**
+* Import Presets: You can now customize how post data is imported as an AEM Mobile Article
+* Added the ability to create new device preview sizes for use when editing articles.
+* * Added Image Sizes for use in AEM Mobile's cards/layout view.
+* Sync allows you to pull changes from the original article if you've made updates to the original post.
+* System Status shows you all required libraries and if they are installed on your server.
+
+**Enhancements**
+* Article List View now lazy loads to prevent memory errors
+* UI Enhancements
+* New tooltips in the Article List View to expand on what the cloud icons mean
+
+**General**
+* New plugin web site with better documentation and new support options
+* Metadata validation to prevent errors when pushing content to AEM Mobile
+* Changed references to DPS to AEM Mobile
+
 ### 2.0.10
 **TEMPLATE CHANGES**
 
